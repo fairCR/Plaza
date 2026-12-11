@@ -14,7 +14,7 @@ Plaza estructura el corpus normativo costarricense como un grafo verificable, al
 
 No es un sitio web. No es una aplicación. No es un buscador.
 
-**Plaza es la capa de datos sobre la cual esas cosas pueden construirse** — por Plaza mismo o por terceros — con la garantía de que lo que construyan descansa sobre información veraz, citable y temporalmente precisa.
+**Plaza es la capa de datos sobre la cual esas cosas pueden construirse** — por Plaza mismo o por terceros — con el objetivo de que lo que construyan descanse sobre información verificable, citable y temporalmente precisa.
 
 ---
 
@@ -26,7 +26,7 @@ SCIJ cumple su función histórica como navegador humano del corpus legal. Sus i
 
 Esta brecha tiene un costo concreto:
 
-> Cuando un asistente de IA hoy responde sobre derecho costarricense, usualmente lo hace desde conocimiento memorizado durante su entrenamiento: puede estar desactualizado, puede alucinar un artículo, y su capacidad de citar fuentes depende de si tiene acceso a retrieval sobre un corpus confiable. Ese corpus confiable, estructurado y citable no existe hoy para el derecho costarricense. Plaza es ese corpus.
+> Cuando un asistente de IA hoy responde sobre derecho costarricense, usualmente lo hace desde conocimiento memorizado durante su entrenamiento: puede estar desactualizado, puede alucinar un artículo, y su capacidad de citar fuentes depende de si tiene acceso a retrieval sobre un corpus confiable. Existen iniciativas que facilitan el acceso programático al derecho costarricense. Plaza busca contribuir a ese ecosistema con un corpus estructurado cuya identidad, procedencia, cobertura y precisión temporal puedan comprobarse explícitamente.
 
 ---
 
@@ -42,7 +42,7 @@ Plaza transforma el corpus normativo costarricense en un recurso que cualquier s
 
 ### Verdad con evidencia
 
-Plaza publica solo lo que puede respaldar con una fuente oficial identificable. Cuando hay incertidumbre, la declara. Cuando hay conflicto entre fuentes, lo registra sin resolverlo silenciosamente.
+Plaza se compromete a publicar solo lo que puede respaldar con una fuente oficial identificable. Cuando hay incertidumbre, la declara. Cuando hay conflicto entre fuentes, lo registra sin resolverlo silenciosamente.
 
 El sistema sabe lo que no sabe.
 
@@ -53,7 +53,7 @@ El sistema sabe lo que no sabe.
 
 Cada norma, cada versión, cada artículo tiene un identificador único que no cambia nunca. Una URI emitida hoy seguirá resolviendo al mismo recurso en diez años.
 
-Los enlaces no se rompen.
+Una identidad publicada no se reasigna silenciosamente; las correcciones conservan su historia.
 
 </td>
 <td width="33%" valign="top">
@@ -62,7 +62,7 @@ Los enlaces no se rompen.
 
 El código bajo AGPL-3.0. Los datos bajo CC BY-SA 4.0. Las decisiones de diseño públicas. Las licencias elegidas precisamente para que nadie pueda cerrar lo que Plaza abre.
 
-La ley es pública; su representación también.
+La apertura se aplica a los materiales cuya redistribución esté jurídicamente habilitada.
 
 </td>
 </tr>
@@ -102,6 +102,9 @@ Snapshots descargables en RDF/Turtle y JSON-LD, con Akoma Ntoso XML como export 
 
 ## Cómo se ve
 
+> [!NOTE]
+> Los siguientes ejemplos ilustran el contrato de diseño. No son respuestas de un servicio activo ni certifican los hechos jurídicos mostrados.
+
 Cada norma en Plaza tiene una URI permanente siguiendo el estándar europeo [ELI](https://op.europa.eu/en/web/eu-vocabularies/eli):
 
 ```
@@ -115,7 +118,7 @@ curl -H "Accept: application/ld+json" \
   https://plaza.cr/eli/cr/asamblea/1988/ley/7092
 ```
 
-Devuelve metadata estructurada con procedencia PROV-O completa:
+La representación prevista contiene metadatos estructurados y procedencia PROV-O. Ejemplo ilustrativo en Turtle:
 
 ```turtle
 <https://plaza.cr/eli/cr/asamblea/1988/ley/7092>
@@ -145,7 +148,7 @@ https://plaza.cr/eli/cr/asamblea/1988/ley/7092/articulo/42/version/2023-01-15
 
 ## Estándares
 
-Plaza no inventa su propio dialecto. Adopta los estándares internacionales que usa la mayor parte del mundo legal y de datos abiertos:
+Plaza no inventa su propio dialecto. Adopta estándares internacionales de datos jurídicos y web semántica:
 
 | Rol | Estándar | Publicador |
 |---|---|---|
@@ -157,15 +160,32 @@ Plaza no inventa su propio dialecto. Adopta los estándares internacionales que 
 | Catálogos de datasets | [**DCAT**](https://www.w3.org/TR/vocab-dcat-3/) | W3C |
 | Validación formal | [**SHACL**](https://www.w3.org/TR/shacl/) | W3C |
 
-Plaza no es un experimento costarricense. Es la manera costarricense de participar de una conversación global sobre cómo debe exponerse el derecho en la era de los datos.
+Plaza es una manera costarricense de participar de una conversación global sobre cómo debe exponerse el derecho en la era de los datos.
 
 El grafo canónico es **ELI-first**: Akoma Ntoso se ofrece como representación XML derivada para quienes necesitan intercambio documental legal.
 
 ---
 
+## Una infraestructura construida colectivamente
+
+La visión de Plaza requiere algo más que software: investigar las condiciones de acceso al derecho, comprobar la calidad de los datos, construir infraestructura y sostener una comunidad capaz de mejorarla.
+
+| Programa | Propósito |
+|---|---|
+| **Observatorio** | Investigar las barreras de acceso a la información jurídica y comunicar hallazgos verificables. |
+| **Laboratorio** | Experimentar, auditar corpus y comprobar métodos e hipótesis. |
+| **Infraestructura** | Construir y preservar el grafo jurídico, sus herramientas y superficies de acceso. |
+| **Comunidad** | Facilitar la participación, el aprendizaje y la continuidad del trabajo colectivo. |
+
+Estos programas comparten una misma misión. No son departamentos ni productos independientes. Personas con conocimientos jurídicos, técnicos o cívicos pueden colaborar en distintos proyectos, incluyendo mediante el uso voluntario de sus recursos computacionales y asistentes de IA. El aporte se evalúa por sus resultados verificables, no por el volumen de cómputo utilizado.
+
+[Orientación estratégica](docs/STRATEGY.md) · [Portafolio de proyectos](docs/PORTFOLIO.md) · [Investigación](research/README.md)
+
+---
+
 ## La constitución del proyecto
 
-Plaza se gobierna por doce documentos fundacionales que establecen, con la rigurosidad de una constitución, qué es Plaza, cómo opera, y qué promete.
+Plaza conserva doce documentos fundacionales que establecen, con la rigurosidad de una constitución, qué es Plaza, cómo opera, y qué promete.
 
 <table>
 <tr>
@@ -207,35 +227,30 @@ Plaza se gobierna por doce documentos fundacionales que establecen, con la rigur
 
 ---
 
+La organización del trabajo se desarrolla en [Gobernanza](docs/GOVERNANCE.md), [Colaboración](docs/COLLABORATION.md) y [Contrato de trabajo](docs/WORK_CONTRACT.md). Para implementar, consultar también el [mapa del repositorio](docs/REPOSITORY_MAP.md), los [contratos de frontera](docs/BOUNDARY_CONTRACTS.md) y su [revisión de integración](docs/CONTRACT_REVIEW.md).
+
+---
+
 ## Estado actual
 
 > [!WARNING]
-> **Plaza está en estado pre-lanzamiento (`0.x.y`).** El diseño está maduro pero todavía no hay datos publicados ni URIs públicas en producción. Las URIs de ejemplo en este documento son ilustrativas, no operativas.
+> **Plaza está en estado pre-lanzamiento (`0.x`).** No hay un corpus de producción certificado ni URIs públicas operativas. Los ejemplos de este documento son ilustrativos.
 
 Lo que existe hoy:
 
-- ✅ Los doce documentos fundacionales, coherentes entre sí.
-- ✅ Diseño del modelo semántico alineado a estándares internacionales.
-- ✅ Política de URIs permanentes completamente especificada.
-- ✅ Modelo de licenciamiento dual con mecanismo de sostenibilidad.
+- Documentos fundacionales, arquitectura y contratos semánticos recuperados.
+- Experiencia previa de adquisición y refinamiento, con auditorías que identifican capacidades y defectos pendientes.
+- Una estructura de programas, proyectos y métodos de contribución.
 
-Lo que está en construcción:
+El siguiente hito es una muestra cualificada de extremo a extremo: fuente habilitada, identidad, evidencia, temporalidad, validación, distribución y consulta reproducible. El primer lanzamiento público no presupone cobertura nacional completa.
 
-- 🔨 Implementación del sistema de habilitación de fuentes, adquisición, refinamiento y canonicalización.
-- 🔨 Primer snapshot público del corpus.
-- 🔨 Publicación de la ontología Plaza bajo dominio permanente.
-
-Lo que está por venir:
-
-- ⏳ Primer lanzamiento público (`1.0.0`) con URIs operativas.
-- ⏳ API REST y servidor MCP accesibles.
-- ⏳ Colaboración institucional formal con fuentes oficiales costarricenses.
+[Condiciones de Plaza 1.0](docs/RELEASE.md) · [Recuperación técnica](docs/IMPLEMENTATION_RECOVERY.md)
 
 ---
 
 ## Cómo involucrarse
 
-Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar.
+Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar. Consultá [CONTRIBUTING.md](CONTRIBUTING.md) y los [Issues](../../issues) para encontrar trabajo habilitado. Las contribuciones asistidas por IA siguen las mismas obligaciones de evidencia y revisión; los agentes deben leer [AGENTS.md](AGENTS.md).
 
 <details>
 <summary><b>Soy abogado o estudio derecho</b></summary>
@@ -287,17 +302,24 @@ Contactanos para explorar formas de colaboración.
 
 </details>
 
+<details>
+<summary><b>Quiero aportar capacidad de IA o cómputo</b></summary>
+
+Podés dedicar voluntariamente tus propios recursos a investigar fuentes públicas, preparar pruebas, revisar documentación o ejecutar paquetes de trabajo habilitados. Elegí una tarea con insumos accesibles y criterios de aceptación claros; coordiná su asignación y entregá resultados reproducibles mediante el flujo de contribución. No hace falta compartir credenciales ni transferir créditos a Plaza.
+
+</details>
+
 ---
 
 ## Licencia
 
-Plaza adopta un **modelo de licenciamiento dual** diseñado para proteger la apertura del proyecto sin ingenuidad respecto a la sostenibilidad.
+La política original de Plaza establece un **modelo de licenciamiento dual** diseñado para proteger la apertura del proyecto sin ingenuidad respecto a la sostenibilidad.
 
-- **Código** — [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Copyleft fuerte que cierra el hueco de SaaS: quien opere Plaza como servicio debe publicar sus modificaciones.
-- **Datos** — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Share-alike: las obras derivadas del corpus también se publican abiertamente.
-- **Vía comercial paralela** — para integraciones en productos cerrados, disponible mediante licenciamiento negociado. Nunca otorga acceso privilegiado a datos, solo el permiso de no compartir las derivaciones.
+- **Código** — [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Copyleft que incluye obligaciones de ofrecer el código fuente correspondiente a usuarios remotos de versiones modificadas, conforme a sus términos.
+- **Datos** — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Share-alike para adaptaciones compartidas de los datos sujetos a esta licencia.
+- **Vía comercial paralela** — para integraciones en productos cerrados, prevista mediante licenciamiento negociado, sujeta a la titularidad y formalización correspondientes. Nunca otorga acceso privilegiado a datos, solo el permiso de no compartir las derivaciones.
 
-Ver [`LICENSING.md`](docs/LICENSING.md) para el modelo completo, incluyendo los cuatro pilares irreversibles que ninguna versión futura puede modificar.
+Ver [`LICENSING.md`](docs/LICENSING.md) para el modelo completo y [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md) para los aspectos de titularidad, CLA y formalización pendientes. No se presume que Plaza pueda licenciar materiales de terceros.
 
 > **Plaza no pertenece a quienes lo desarrollan. Pertenece al país.**
 
@@ -305,7 +327,7 @@ Ver [`LICENSING.md`](docs/LICENSING.md) para el modelo completo, incluyendo los 
 
 ## Respaldo
 
-Plaza es impulsado por voluntarios costarricenses y cuenta con el interés activo de la [Fundación Costarricense de IA Responsable (FAIR)](https://www.fair.cr/) como comunidad asociada.
+Plaza busca reunir a personas y comunidades costarricenses interesadas en el acceso abierto al derecho. La [Fundación Costarricense de IA Responsable (FAIR)](https://www.fair.cr/) figura en la presentación original como comunidad interesada; ello no equivale a afirmar un respaldo institucional formal.
 
 Si tu organización comparte estos valores y quiere respaldar formalmente el proyecto, contactanos.
 
