@@ -250,14 +250,14 @@ El siguiente hito es una muestra cualificada de extremo a extremo: fuente habili
 
 ## Cómo involucrarse
 
-Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar. Consultá [CONTRIBUTING.md](CONTRIBUTING.md) y los [Issues](../../issues) para encontrar trabajo habilitado. Las contribuciones asistidas por IA siguen las mismas obligaciones de evidencia y revisión; los agentes deben leer [AGENTS.md](AGENTS.md).
+Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar. Consultá [CONTRIBUTING.md](CONTRIBUTING.md) y los [Issues](https://github.com/fairCR/Plaza/issues) para encontrar trabajo habilitado. Las contribuciones asistidas por IA siguen las mismas obligaciones de evidencia y revisión; los agentes deben leer [AGENTS.md](AGENTS.md).
 
 <details>
 <summary><b>Soy abogado o estudio derecho</b></summary>
 
 <br>
 
-Tu conocimiento jurídico es invaluable para validar el modelo de datos, revisar las convenciones de identificación, y asegurar que las decisiones técnicas respetan la realidad jurídica costarricense. Abrí un [issue](../../issues) con tu perspectiva o contactanos directamente.
+Tu conocimiento jurídico es invaluable para validar el modelo de datos, revisar las convenciones de identificación, y asegurar que las decisiones técnicas respetan la realidad jurídica costarricense. Abrí un [issue](https://github.com/fairCR/Plaza/issues) con tu perspectiva o contactanos directamente.
 
 Áreas donde más necesitamos criterio jurídico:
 
@@ -272,7 +272,7 @@ Tu conocimiento jurídico es invaluable para validar el modelo de datos, revisar
 
 <br>
 
-El código está en construcción. Antes de contribuir código al repositorio principal, el proyecto requiere formalizar su Contributor License Agreement (CLA) — ver [`LICENSING.md`](docs/LICENSING.md). Mientras tanto, podés contribuir:
+El código está en construcción. Podés contribuir desde tus capacidades:
 
 - Revisando los documentos técnicos ([`DATA_MODEL.md`](docs/DATA_MODEL.md), [`ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`QUALITY_AND_VALIDATION.md`](docs/QUALITY_AND_VALIDATION.md)) y reportando inconsistencias.
 - Proponiendo diseños alternativos donde veas mejoras.
@@ -305,7 +305,7 @@ Contactanos para explorar formas de colaboración.
 <details>
 <summary><b>Quiero aportar capacidad de IA o cómputo</b></summary>
 
-Podés dedicar voluntariamente tus propios recursos a investigar fuentes públicas, preparar pruebas, revisar documentación o ejecutar paquetes de trabajo habilitados. Elegí una tarea con insumos accesibles y criterios de aceptación claros; coordiná su asignación y entregá resultados reproducibles mediante el flujo de contribución. No hace falta compartir credenciales ni transferir créditos a Plaza.
+Podés dedicar voluntariamente tus propios recursos a investigar fuentes públicas, preparar pruebas, revisar documentación o ejecutar paquetes de trabajo habilitados. Elegí una tarea con insumos accesibles y criterios de aceptación claros; coordiná su asignación y entregá resultados reproducibles mediante el flujo de contribución. No hace falta compartir credenciales ni transferir créditos a Plaza. Tampoco necesitás saber Git: consultá la [guía de colaboración](docs/COLLABORATION.md).
 
 </details>
 
@@ -313,13 +313,9 @@ Podés dedicar voluntariamente tus propios recursos a investigar fuentes públic
 
 ## Licencia
 
-La política original de Plaza establece un **modelo de licenciamiento dual** diseñado para proteger la apertura del proyecto sin ingenuidad respecto a la sostenibilidad.
+La política fundacional propuesta mantiene AGPL-3.0 para código original autorizado y CC BY-SA 4.0 para documentación y datos originales autorizados. Los textos oficiales y materiales de terceros conservan su régimen propio. El uso comercial conforme a las licencias está permitido; no se ofrece relicenciamiento comercial paralelo.
 
-- **Código** — [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Copyleft que incluye obligaciones de ofrecer el código fuente correspondiente a usuarios remotos de versiones modificadas, conforme a sus términos.
-- **Datos** — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Share-alike para adaptaciones compartidas de los datos sujetos a esta licencia.
-- **Vía comercial paralela** — para integraciones en productos cerrados, prevista mediante licenciamiento negociado, sujeta a la titularidad y formalización correspondientes. Nunca otorga acceso privilegiado a datos, solo el permiso de no compartir las derivaciones.
-
-Ver [`LICENSING.md`](docs/LICENSING.md) para el modelo completo y [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md) para los aspectos de titularidad, CLA y formalización pendientes. No se presume que Plaza pueda licenciar materiales de terceros.
+Ver [`LICENSING.md`](docs/LICENSING.md) y [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md) para condiciones de entrada en vigor. No se presume titularidad ni autorización de redistribución.
 
 > **Plaza no pertenece a quienes lo desarrollan. Pertenece al país.**
 
@@ -337,6 +333,6 @@ Si tu organización comparte estos valores y quiere respaldar formalmente el pro
 
 **Construido en Costa Rica, para Costa Rica, bajo estándares globales.**
 
-[Documentación](./docs) · [Issues](../../issues) · [Discusiones](../../discussions)
+[Documentación](./docs) · [Issues](https://github.com/fairCR/Plaza/issues) · [Discusiones](https://github.com/fairCR/Plaza/discussions)
 
 </div>

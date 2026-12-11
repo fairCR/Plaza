@@ -1,7 +1,7 @@
 ---
 name: Paquete de trabajo
 about: Proponer una contribución verificable
-labels: proposed
+labels: propuesto
 ---
 ## Pregunta y resultado
 ## Iniciativa u operación

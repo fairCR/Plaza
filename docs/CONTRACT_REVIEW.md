@@ -1,6 +1,6 @@
 # Revisión de integración contractual
 
-Propuestas de interpretación, pendientes de aprobación; no modifican los ocho documentos históricos. Cada proyecto responsable debe resolver su punto antes de implementar la conducta afectada.
+Interpretaciones de diseño propuestas para ratificación; no modifican los ocho documentos históricos. Cada proyecto responsable debe resolver su punto antes de implementar la conducta afectada.
 
 | ID | Cláusulas | Propuesta y prueba de aceptación | Responsable |
 |---|---|---|---|
@@ -11,6 +11,6 @@ Propuestas de interpretación, pendientes de aprobación; no modifican los ocho 
 | CR-05 | QUALITY: exposición de issues, has_open_issue, C4 | Marcador público sin referencia operacional sensible; decidir representación compatible con modelo y SHACL. Probar que no filtra detalles. | INF-04/06 |
 | CR-06 | ARCHITECTURE: cada triple rastreable; QUALITY C2 | Procedencia por afirmación material y vínculo a evidencia preservada; distinguir triples estructurales derivados y su transformación. Definir granularidad RDF y probar recorrido inverso. | INF-06 |
 | CR-07 | ACCESS_SURFACES: superficies actuales; VERSIONING: pre-lanzamiento | Interpretar superficies como contratos previstos, no servicios disponibles. Verificar README y documentación de capacidades antes de publicar. | INF-08 |
-| CR-08 | LICENSING: CLA, vía comercial; GOVERNANCE | No presumir titularidad ni autorización comercial. Resolver instrumentos antes de aceptar contribuciones sustantivas. | Mantenedores autorizados |
+| CR-08 | LICENSING: CLA, vía comercial; GOVERNANCE | Adoptar DCO ordinario condicionado a entrada en vigor; no ofrecer relicenciamiento comercial ni presumir titularidad. | Mantenedores autorizados |
 
 No se declara cotejo exhaustivo de cada propiedad, estándar externo o condición jurídica. No reducir criterios C0–C17 ni garantías de identidad por conveniencia.

@@ -1,19 +1,15 @@
-# Cómo contribuir
+# Cómo contribuir a Plaza
 
-Puedes aportar tiempo, criterio humano o capacidad de IA propia. No hay cuotas ni obligación de revelar tokens, gastos o conversaciones privadas.
+Plaza se construye entre personas que quieren que el derecho costarricense sea más accesible. Podés aportar una hora, conocimiento especializado, curiosidad, revisión o capacidad de IA. No hay cuotas ni una contribución mínima.
 
-1. Entra a Issues y filtra `ready`. Elige una tarea cuyo esfuerzo y requisitos se ajusten a tu capacidad.
-2. Comenta que quieres asumirla. Espera confirmación y asignación de un mantenedor antes de comenzar la ejecución primaria. La revisión independiente puede ser paralela si se identifica como tal.
-3. Entrega a tu agente el enlace del issue y el repositorio; debe leer AGENTS.md. Si trabajas sin agente, aplica el mismo contrato.
-4. Trabaja en rama propia o fork autorizado. Conserva resultados parciales útiles.
-5. Abre PR con evidencia, método, límites y vínculo al issue. Responde a revisión. No cierres la tarea hasta aceptación e integración.
+1. Explorá [los proyectos](docs/PORTFOLIO.md) y [las tareas](https://github.com/fairCR/Plaza/issues). Buscá las disponibles y sin bloqueo, o proponé una pregunta.
+2. Comentá qué te interesa hacer. Coordinamos la tarea para evitar duplicaciones y confirmar que tenés los insumos necesarios.
+3. Elegí cómo trabajar: por tu cuenta, con otras personas o con tu asistente de IA. No necesitás instalar herramientas para una investigación documental.
+4. Compartí el resultado, sus fuentes y lo que quedó pendiente. Podés usar un comentario con un archivo Markdown o un PR si manejás Git.
+5. Revisamos juntos el resultado. Una corrección o un resultado negativo también pueden ser aportes útiles.
 
-Puedes devolver una tarea en cualquier momento: deja un handoff y pide retirar la asignación. Si solo quieres proponer una pregunta, abre un issue de propuesta. No necesitas crear un proyecto nuevo.
+Podés devolver una tarea cuando lo necesités. Dejá lo que aprendiste y los próximos pasos, sin obligación de justificar tu disponibilidad.
 
-## Licencias y privacidad
-La política histórica contempla AGPL, CC BY-SA y CLA con excepción menor DCO. Su ratificación, titularidad e instrumentos operativos están pendientes; no se aceptarán contribuciones sustantivas en contradicción con ella. No se presume que el grupo pueda relicenciar datos de terceros. No subas expedientes privados, credenciales ni archivos sin derechos de publicación. El mantenedor debe confirmar la habilitación aplicable antes de integrar.
+Consultá la [guía práctica de colaboración](docs/COLLABORATION.md) para ejemplos y el [contrato de trabajo](docs/WORK_CONTRACT.md) para los controles de integración. Si usás un agente, compartile también [AGENTS.md](AGENTS.md).
 
-## Punto de entrada para agentes
-Usa AGENTS.md y docs/WORK_CONTRACT.md. La contribución es el resultado verificable, no el volumen de cómputo consumido.
-
-La política histórica de licencias permanece en `docs/LICENSING.md`; las condiciones pendientes de transición se detallan en `docs/LICENSING_TRANSITION.md`. No aceptar contribuciones sustantivas hasta resolver las condiciones aplicables.
+Compartí únicamente materiales que podás compartir legítimamente; no publiques credenciales ni conversaciones privadas. Las [licencias](docs/LICENSING.md) y sus [condiciones de transición](docs/LICENSING_TRANSITION.md) se gestionan al integrar, sin convertir la orientación inicial en un trámite jurídico.

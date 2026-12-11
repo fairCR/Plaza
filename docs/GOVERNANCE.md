@@ -1,11 +1,19 @@
-# Gobernanza propuesta — pendiente de ratificación
+# Gobernanza fundacional
 
-La comunidad determina propósito, alcance, prioridades, política de publicación y licencias. Los mantenedores autorizados coordinan asignaciones, revisiones e integración. Cada colaborador acepta voluntariamente su responsabilidad y conserva control de su presupuesto. Los agentes ejecutan y proponen; no representan institucionalmente al grupo ni deciden contratos.
+Plaza adopta participación abierta e integración controlada. Su propósito y los cuatro programas se definen en VISION y PORTFOLIO. Los programas no son cargos ni departamentos.
 
-Cambios materiales requieren decisión humana registrada con alcance, razones, alternativas, responsable autorizado y revisión. No se presume quórum, titularidad, mandato de FAIR ni autoridad individual no confirmada. Hasta ratificación, no modificar licencias, emitir posiciones institucionales ni aceptar contribuciones sustantivas incompatibles con el CLA histórico. Las comunicaciones personales y estrategia procesal quedan separadas.
+## Autoridad y responsabilidad
+La custodia fundacional corresponde a las personas expresamente autorizadas por el proyecto. La administración de GitHub es una capacidad técnica, no prueba de titularidad ni representación institucional. El responsable fundador propone prioridades, designa mantenedores con su consentimiento y registra decisiones; su designación efectiva requiere acuerdo de las personas legitimadas. No se presume mandato de una organización externa.
 
-Los quince proyectos están abiertos a contribuciones. Cada ejecución requiere resultado, alcance, aceptación, responsable voluntario, capacidad y autorización. Operaciones recurrentes no requieren proyectos artificiales. Reuniones solo cuando tengan propósito concreto. No rankings, cuotas ni vigilancia de gastos.
+Los mantenedores coordinan tareas, verifican insumos, asignan revisores y aceptan entregas dentro de su mandato. Los participantes proponen, ejecutan y revisan voluntariamente. Los agentes no adquieren autoridad por producir resultados. Nadie puede comprometer recursos ajenos ni hablar institucionalmente sin autorización.
 
-Piloto: evaluar descubrimiento de tareas, claridad, reproducibilidad, duplicación, carga de revisión y capacidad de abandonar sin pérdida. Revisar reglas con evidencia de fricción real.
+## Decisiones
+Los cambios de propósito, arquitectura, licencias, publicación o representación requieren decisión humana explícita y registrada en un PR o documento de decisión: problema, alternativas, razones, alcance, autoridad, condiciones y revisión. Las decisiones ordinarias se delegan al mantenedor competente. Las discrepancias se documentan y se busca acuerdo; sin autoridad o evidencia suficiente se mantiene el estado anterior. No se inventan quórums ni votaciones vinculantes.
 
-La política histórica de licencias permanece en `docs/LICENSING.md`; las condiciones pendientes de transición se detallan en `docs/LICENSING_TRANSITION.md`. No aceptar contribuciones sustantivas hasta resolver las condiciones aplicables.
+## Integración y conflictos
+Toda contribución sustantiva requiere revisión independiente; la interpretación jurídica y la publicación de datos requieren revisión especializada. Si no hay revisor, no se integra. Los conflictos de interés se declaran y se reasigna la revisión. Una excepción fundacional para cambios administrativos no puede sustituir derechos, evidencia ni revisión jurídica; debe quedar registrada. Las decisiones se pueden reconsiderar con evidencia nueva, preservando su historia.
+
+## Participación y aprendizaje
+Los quince proyectos permanecen abiertos como cartera; solo se ejecutan paquetes habilitados. No hay cuotas, rankings ni obligación de revelar gastos. Se puede abandonar una tarea con entrega parcial y reasignación. Revisar periódicamente claridad, reproducibilidad, carga de revisión y autonomía. Delegar responsabilidades conforme aparezcan necesidades y capacidad demostrada, sin cargos ficticios.
+
+Ver [contrato de trabajo](WORK_CONTRACT.md), [licenciamiento](LICENSING.md) y [conducta](../CODE_OF_CONDUCT.md).

@@ -10,7 +10,13 @@ Issues: trabajo y estado. PR: entrega y revisión. main: conocimiento integrado.
 Pregunta y resultado, iniciativa u operación, insumos accesibles, alcance y exclusiones, entregable, criterio observable, dependencias, riesgo, esfuerzo S/M/L orientativo y revisión requerida. Verificar acceso desde un colaborador nuevo, no desde la máquina del autor. No marcar ready con autorización o evidencia pendiente.
 
 ## Entrega y conocimiento
-PR vinculado: base Git, alcance, archivos, evidencia, método, pins, pruebas y resultados reales, límites, pendientes, próxima acción. Hallazgo persistente: pregunta, fuente (URL, fecha, versión, localizador, condiciones), observación, inferencia separada, verificación y referencias. Hash si se preserva copia; no demuestra autenticidad. Referenciar en lugar de duplicar. No imponer esquema global antes del piloto.
+Entrega por issue o PR vinculado: base Git cuando corresponda, alcance, archivos, evidencia, método, pins, pruebas y resultados reales, límites, pendientes, próxima acción. Hallazgo persistente: pregunta, fuente (URL, fecha, versión, localizador, condiciones), observación, inferencia separada, verificación y referencias. Hash si se preserva copia; no demuestra autenticidad. Referenciar en lugar de duplicar. No imponer esquema global antes del piloto.
+
+El mantenedor puede trasladar una entrega textual a un PR con atribución y confirmación del participante, sin firmar declaraciones en su nombre.
 
 ## Revisión
 Mecánica: cambios menores inequívocos. Independiente: afirmaciones sustantivas, métodos y datos. Humana especializada: interpretación jurídica, publicación, comunicaciones oficiales. No autoaprobar resultados sustantivos; sin revisor, mantener review. Merge no certifica verdad jurídica. Resultados negativos reproducibles son válidos. Correcciones conservan motivo y procedencia cuando sea legítimo.
+
+## Correspondencia editorial de estados
+
+Los identificadores internos de estado no son etiquetas adicionales. En GitHub se representan como `propuesto` (proposed), `disponible` (ready), `asignado` (claimed), `en-curso` (in-progress), `revisión` (review), `aceptado` (done) y `cancelado` (cierre sin aceptación). `bloqueado` corresponde a blocked. Las vistas de Projects derivan de estos estados; no mantienen una segunda autoridad.
