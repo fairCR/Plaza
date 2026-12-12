@@ -16,7 +16,7 @@ Fuente consultada 2026-12-10: https://www.archivonacional.go.cr/web/normativa/le
 | 17 | Informe anual sobre acceso y transparencia | Fuente para investigación institucional |
 | 18 | Material producido por funcionario en ejercicio de funciones bajo dominio público | Excepciones datos personales y límites constitucionales, internacionales y legales |
 
-Art.18 es prioritario: armonizar con Ley 6683, no presumir derogación tácita ni que dominio público administrativo equivale automáticamente a ausencia de derechos autorales. Art.8 es defensa relevante de PGR: demostrar diferencia entre información solicitada y consulta disponible.
+Art.18 es prioritario: armonizar con Ley 6683, no presumir derogación tácita ni que dominio público administrativo equivale automáticamente a ausencia de derechos autorales.
 
 Ley 6683: arts.1 originalidad de compilaciones; 8 transformaciones independientes; 63 derechos estatales; 75 reproducción fiel a edición oficial. WIPO texto 2010 https://www.wipo.int/wipolex/es/legislation/details/11316 ; perfil identifica versión 2021 (CR124) https://www.wipo.int/wipolex/es/judgments/members/profile/CR . No certificar vigencia 2026 desde versión 2010. ADPIC 10.2, Berna 2.4, Decreto 24611 art.3.3 (vigencia pendiente). Constitución arts.11,27,30,48; CADH art.13. Ley 7135 art.35: dos regímenes temporales, lesión persistente vs derechos consentibles; art.36 otras vías. Fuente https://www.csv.go.cr/documents/20126/47774/Ley%2Bde%2Bla%2BJurisdicci%C3%B3n%2BConstitucional.pdf/46020169-c190-6cd6-aac0-80bebe37bcd5?t=1558541672420 .
 

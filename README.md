@@ -72,6 +72,9 @@ La apertura se aplica a los materiales cuya redistribución esté jurídicamente
 
 ## ¿A quién sirve?
 
+> [!NOTE]
+> Las capacidades descritas en esta sección son previstas. Ver [Estado actual](#estado-actual).
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -85,7 +88,7 @@ Verificación de derecho vigente con trazabilidad a publicación oficial. Citaci
 
 #### 🤖 Sistemas de IA
 
-Fuente verificable para asistentes legales, chatbots institucionales, y herramientas de análisis. Servidor MCP nativo. Retrieval determinístico con citas que el usuario final puede verificar.
+Fuente verificable para asistentes legales, chatbots institucionales, y herramientas de análisis. Servidor MCP previsto, con retrieval determinístico y citas que el usuario final pueda verificar.
 
 </td>
 <td width="33%" valign="top">
@@ -250,7 +253,7 @@ El siguiente hito es una muestra cualificada de extremo a extremo: fuente habili
 
 ## Cómo involucrarse
 
-Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar. Consultá [CONTRIBUTING.md](CONTRIBUTING.md) y los [Issues](https://github.com/fairCR/Plaza/issues) para encontrar trabajo habilitado. Las contribuciones asistidas por IA siguen las mismas obligaciones de evidencia y revisión; los agentes deben leer [AGENTS.md](AGENTS.md).
+Plaza es un proyecto comunitario. Si querés sumarte, hay varias puertas de entrada según lo que puedas aportar. Consultá [CONTRIBUTING.md](CONTRIBUTING.md) y los [Issues](https://github.com/fairCR/Plaza/issues) para encontrar trabajo habilitado. Las contribuciones asistidas por IA siguen las mismas obligaciones de evidencia y revisión; los agentes deben leer [AGENTS.md](AGENTS.md). Mientras la política de licencias propuesta no entre en vigor, los aportes sustantivos pueden prepararse y revisarse, pero no se integran (ver [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md)).
 
 <details>
 <summary><b>Soy abogado o estudio derecho</b></summary>
@@ -313,9 +316,9 @@ Podés dedicar voluntariamente tus propios recursos a investigar fuentes públic
 
 ## Licencia
 
-La política fundacional propuesta mantiene AGPL-3.0 para código original autorizado y CC BY-SA 4.0 para documentación y datos originales autorizados. Los textos oficiales y materiales de terceros conservan su régimen propio. El uso comercial conforme a las licencias está permitido; no se ofrece relicenciamiento comercial paralelo.
+Rige la política de [`LICENSING.md`](docs/LICENSING.md): AGPL-3.0 para el código y CC BY-SA 4.0 para los datos, con los términos allí descritos. Los textos oficiales y materiales de terceros conservan su régimen propio.
 
-Ver [`LICENSING.md`](docs/LICENSING.md) y [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md) para condiciones de entrada en vigor. No se presume titularidad ni autorización de redistribución.
+Se propone una política sucesora en [`LICENSING_PROPOSAL.md`](docs/LICENSING_PROPOSAL.md) (DCO en lugar de CLA y sin relicenciamiento comercial paralelo). No entra en vigor hasta cumplir las condiciones de [`LICENSING_TRANSITION.md`](docs/LICENSING_TRANSITION.md). No se presume titularidad ni autorización de redistribución.
 
 > **Plaza no pertenece a quienes lo desarrollan. Pertenece al país.**
 

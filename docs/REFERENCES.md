@@ -76,9 +76,9 @@ No pretende ser enciclopédico. Lo que está aquí es lo que aparece en los docu
 
 **CC BY 4.0 (Creative Commons Attribution 4.0)** — licencia permisiva de Creative Commons que solo exige atribución. Menos restrictiva que BY-SA. Compatible con BY-SA en la dirección de incorporación (BY-SA puede absorber material BY). Ver: [creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/).
 
-**CLA (Contributor License Agreement)** — acuerdo mediante el cual quien contribuye código a un proyecto otorga al proyecto los derechos necesarios para relicenciarlo bajo otras licencias. Su alcance depende del acuerdo; puede facilitar el relicenciamiento.
+**CLA (Contributor License Agreement)** — acuerdo mediante el cual quien contribuye código a un proyecto otorga al proyecto los derechos necesarios para relicenciarlo bajo otras licencias. Indispensable para proyectos con modelo de licenciamiento dual.
 
-**DCO (Developer Certificate of Origin)** — alternativa ligera al CLA: una declaración que el contribuyente firma en cada commit (`Signed-off-by:`) afirmando que tiene derecho a contribuir el código. No concede automáticamente derechos de relicenciamiento; puede utilizarse como mecanismo ordinario.
+**DCO (Developer Certificate of Origin)** — alternativa ligera al CLA: una declaración que el contribuyente firma en cada commit (`Signed-off-by:`) afirmando que tiene derecho a contribuir el código. Menos robusto que un CLA pero más práctico para contribuciones pequeñas.
 
 ### Protocolos y superficies de acceso
 

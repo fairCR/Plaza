@@ -1,6 +1,6 @@
 # Principios
 
-Estado: propuesta de transición. Los doce principios históricos conservan sus garantías; los mecanismos se rigen por los contratos técnicos recuperados.
+Estado: propuesta de transición. Esta lista reorganiza los [doce principios históricos](https://github.com/fairCR/Plaza/blob/03d0f3cd23e5de0978c7b791db05ecd82630b3b7/docs/PRINCIPLES.md) (1–12) y añade cuatro de colaboración (13–16). No los sustituye: ante cualquier diferencia prevalecen las garantías y el orden de prioridad del texto histórico. Los mecanismos se rigen por los contratos técnicos recuperados.
 
 1. **Evidencia antes que inferencia.** Separar observación, inferencia, hipótesis y decisión. No ocultar conflictos ni incertidumbre.
 2. **Identidad permanente.** Diseñar referencias recuperables y no reutilizar identificadores publicados para entidades distintas. No prometer URIs de producción antes de validarlas.

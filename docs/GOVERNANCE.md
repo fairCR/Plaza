@@ -16,4 +16,4 @@ Toda contribución sustantiva requiere revisión independiente; la interpretaci�
 ## Participación y aprendizaje
 Los quince proyectos permanecen abiertos como cartera; solo se ejecutan paquetes habilitados. No hay cuotas, rankings ni obligación de revelar gastos. Se puede abandonar una tarea con entrega parcial y reasignación. Revisar periódicamente claridad, reproducibilidad, carga de revisión y autonomía. Delegar responsabilidades conforme aparezcan necesidades y capacidad demostrada, sin cargos ficticios.
 
-Ver [contrato de trabajo](WORK_CONTRACT.md), [licenciamiento](LICENSING.md) y [conducta](../CODE_OF_CONDUCT.md).
+Ver [contrato de trabajo](WORK_CONTRACT.md), [licenciamiento vigente](LICENSING.md), [propuesta de licenciamiento](LICENSING_PROPOSAL.md) y [conducta](../CODE_OF_CONDUCT.md).

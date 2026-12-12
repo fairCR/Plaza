@@ -12,4 +12,4 @@ Podés devolver una tarea cuando lo necesités. Dejá lo que aprendiste y los pr
 
 Consultá la [guía práctica de colaboración](docs/COLLABORATION.md) para ejemplos y el [contrato de trabajo](docs/WORK_CONTRACT.md) para los controles de integración. Si usás un agente, compartile también [AGENTS.md](AGENTS.md).
 
-Compartí únicamente materiales que podás compartir legítimamente; no publiques credenciales ni conversaciones privadas. Las [licencias](docs/LICENSING.md) y sus [condiciones de transición](docs/LICENSING_TRANSITION.md) se gestionan al integrar, sin convertir la orientación inicial en un trámite jurídico.
+Compartí únicamente materiales que podás compartir legítimamente; no publiques credenciales ni conversaciones privadas. La [política de licencias vigente](docs/LICENSING.md), la [propuesta](docs/LICENSING_PROPOSAL.md) y sus [condiciones de transición](docs/LICENSING_TRANSITION.md) se gestionan al integrar, sin convertir la orientación inicial en un trámite jurídico.

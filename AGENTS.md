@@ -17,4 +17,4 @@ Guardar el resultado reutilizable en su hogar canónico, no solo en el chat. Reg
 ## Ubicación
 Consultar docs/REPOSITORY_MAP.md. No crear pipelines, modelos canónicos ni árboles por proyecto paralelos. Si falta contrato de frontera, detener implementación y solicitar decisión.
 
-Consultar la política propuesta en `docs/LICENSING.md` y sus condiciones de entrada en vigor en `docs/LICENSING_TRANSITION.md`. No integrar contribuciones sustantivas hasta satisfacerlas.
+Consultar la política vigente en `docs/LICENSING.md`, la propuesta en `docs/LICENSING_PROPOSAL.md` y sus condiciones de entrada en vigor en `docs/LICENSING_TRANSITION.md`. No integrar contribuciones sustantivas hasta satisfacerlas.
