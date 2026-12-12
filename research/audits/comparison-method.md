@@ -1,0 +1,2 @@
+# Comparación de corpus
+El ensayo previo no permite medir discrepancias jurídicas: unidades y fechas no equivalentes, candidatos ambiguos. No reutilizar sus cifras. Fijar revisiones, distinguir obra, expresión y artículo, resolver identidad y fechas, contrastar evidencia oficial. Dos derivados de una fuente no constituyen corroboración independiente. Candidatos: https://github.com/LawCodex/cr y https://github.com/lexifina/costa-rica-law .
