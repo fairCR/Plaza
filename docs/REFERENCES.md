@@ -64,6 +64,42 @@ No pretende ser enciclopédico. Lo que está aquí es lo que aparece en los docu
 
 **Ente emisor** — órgano del Estado que emite una norma (Asamblea Legislativa, Poder Ejecutivo, Poder Judicial, TSE, etc.).
 
+### Datos parlamentarios (propuesta)
+
+*Términos de la propuesta de [datos parlamentarios](DATA_MODEL.md#datos-parlamentarios-propuesta-pendiente-de-decisión); no son vigentes hasta que se apruebe [DECISION_DATOS_PARLAMENTARIOS](DECISION_DATOS_PARLAMENTARIOS.md).*
+
+**ELI-DL (ELI Draft Legislation)** — extensión de ELI para el proceso legislativo: actividades, participaciones, decisiones, votos y proyectos. Ver: [data.europa.eu/eli/eli-draft-legislation-ontology](https://data.europa.eu/eli/eli-draft-legislation-ontology).
+
+**ELI-EP** — perfil de aplicación del Parlamento Europeo sobre ELI y ELI-DL, con DCAT, ORG, FOAF y PROV. Precedente directo del enfoque de Plaza. Ver: [europarl.github.io/eli-ep](https://europarl.github.io/eli-ep/).
+
+**Activity / Participation (ELI-DL)** — una *Activity* es algo que ocurre en un contexto legal (una sesión, una votación); una *Participation* es la intervención de un agente en una actividad con un rol. Una persona ausente no tiene Participation.
+
+**Perfil de aplicación** — conjunto de términos tomados de varios vocabularios, con restricciones de uso, para un caso concreto. No es un vocabulario nuevo.
+
+**Registro de asistencia (`plaza:AttendanceRecord`)** — extensión propuesta: una persona en una sesión, con su estado (presente; ausente con licencia o permiso; ausente, justificado; ausente, motivo no consta) y la cita del documento que lo respalda (posición con selectores de W3C Web Annotation). Nunca incluye el motivo.
+
+**Acta** — documento oficial de lo ocurrido en una sesión de un órgano colegiado, con la lista de presentes. Fuente primaria de los datos parlamentarios.
+
+**Expediente (legislativo)** — número con el que la Asamblea Legislativa identifica un proyecto de ley a lo largo de su trámite.
+
+**Trámite (de un proyecto)** — sucesión de etapas por las que pasa un proyecto hasta ser ley o archivarse: presentación, comisión, debates, consulta de constitucionalidad, sanción o veto, publicación. En ELI-DL es un `eli-dl:LegislativeProcess` que se compone de actividades, cada una en una etapa (`eli-dl:ProcessStage`). Los valores de etapa de Plaza salen de la Constitución y del Reglamento de la Asamblea.
+
+**Moción** — propuesta que un diputado presenta durante el trámite. El Reglamento distingue, entre otras, las de fondo, de forma, de reiteración, de orden, de revisión y de apelación. Las que cambian el texto del proyecto son enmiendas (`eli-dl:AmendmentToDraftLegislationWork`); las de orden, revisión y apelación son decisiones sobre el procedimiento y se modelan como actividades.
+
+**Dictamen (de comisión)** — informe de una comisión sobre un proyecto; puede ser afirmativo o negativo, de mayoría o de minoría (el Reglamento de la Asamblea Legislativa los distingue, por ejemplo en el artículo 81 bis). Su sentido no es lo mismo que el resultado de la votación; ELI-DL solo modela el segundo, y Plaza lo cubre con una lista SKOS (ver [DATA_MODEL](DATA_MODEL.md#vocabularios-mínimos-skos)).
+
+**Regidor, síndico** — integrantes de un concejo municipal; las actas los listan por separado como propietarios y suplentes. Según el Código Municipal (Ley 7794), los regidores deben concurrir a las sesiones (art. 26 a) y los regidores suplentes deben asistir a todas (art. 28), con voz, y con voto cuando sustituyen; el síndico y su suplente tienen voz sin voto (Constitución, art. 172). Verificado en una copia no oficial; confirmar en SINALEVI.
+
+**Licencia o permiso (de ausencia)** — autorización de un órgano para que una persona integrante no asista a una sesión. El Directorio Legislativo cita en sus actas el «Reglamento de ausencias de los diputados y las diputadas» (15 de marzo de 2022); su texto no se verificó para este documento.
+
+**Popolo** — proyecto de especificaciones JSON para datos legislativos (personas, organizaciones, membresías, mociones, votos). En Plaza, solo formato de salida opcional. Ver: [popoloproject.com/specs](https://www.popoloproject.com/specs/).
+
+**OParl** — estándar alemán de datos abiertos de concejos municipales. Su sesión (*Meeting*) lista las personas que participaron realmente. Ver: [oparl.org/spezifikation](https://oparl.org/spezifikation/online-ansicht/).
+
+**ORI-A** — estándar neerlandés de archivo de información de concejos. Registra rol, hora de entrada y hora de salida de cada participante, y personas relacionadas con la reunión que no estuvieron presentes. Ver: [ori-a.nl/xml-schema](https://ori-a.nl/xml-schema).
+
+**CSVW (CSV on the Web)** — recomendación del W3C (2015) que describe las columnas y tipos de un CSV, y la propiedad RDF de cada columna, con un archivo de metadatos JSON-LD. Ver: [w3.org/TR/tabular-data-model](https://www.w3.org/TR/tabular-data-model/).
+
 ### Licenciamiento y código abierto
 
 **Copyleft** — familia de licencias de software libre que exigen que las obras derivadas se publiquen bajo la misma licencia. Opuesto a las licencias permisivas (MIT, BSD, Apache) que permiten que las derivaciones sean privativas.
@@ -118,7 +154,13 @@ Plaza se alinea con los siguientes estándares internacionales. Cada uno cumple 
 | **PROV-O** | W3C | Recommendation 2013 | Ontología de procedencia: quién afirmó qué, cuándo, basado en qué | [w3.org/TR/prov-o](https://www.w3.org/TR/prov-o/) |
 | **SKOS** | W3C | Recommendation 2009 | Vocabularios controlados (tipos de norma, emisores, estados) | [w3.org/TR/skos-reference](https://www.w3.org/TR/skos-reference/) |
 | **DCAT** | W3C | v3 (2024) | Catalogación de datasets y servicios de datos | [w3.org/TR/vocab-dcat-3](https://www.w3.org/TR/vocab-dcat-3/) |
-| **W3C ORG** | W3C | Recommendation 2014 | Reservado para capa institucional futura (organizaciones, cargos) | [w3.org/TR/vocab-org](https://www.w3.org/TR/vocab-org/) |
+| **W3C ORG** | W3C | Recommendation 2014 | Reservado para capa institucional futura (organizaciones, cargos); propuesta de activación parcial para datos parlamentarios | [w3.org/TR/vocab-org](https://www.w3.org/TR/vocab-org/) |
+| **ELI-DL** | Oficina de Publicaciones de la UE | sin versión declarada en el archivo consultado | Propuesto: actividades, participaciones y votos parlamentarios | [data.europa.eu/eli/eli-draft-legislation-ontology](https://data.europa.eu/eli/eli-draft-legislation-ontology) |
+| **FOAF** | FOAF project | Vocabulary Specification 0.99 | Propuesto: nombres de personas | [xmlns.com/foaf/spec](http://xmlns.com/foaf/spec/) |
+| **CSVW** | W3C | Recommendation 2015 | Propuesto: metadatos de CSV publicados | [w3.org/TR/tabular-data-model](https://www.w3.org/TR/tabular-data-model/) |
+| **Popolo** | Popolo Project | actual | Propuesto: formato de salida opcional | [popoloproject.com/specs](https://www.popoloproject.com/specs/) |
+| **Web Annotation Data Model** | W3C | Recommendation 2017 | Propuesto: posición exacta de una cita dentro de un artefacto (`oa:SpecificResource`, `oa:FragmentSelector`) | [w3.org/TR/annotation-model](https://www.w3.org/TR/annotation-model/) |
+| **Vocabularios `ep-*` (roles, actividades, métodos y estados de decisión)** | Parlamento Europeo | 2025 | Propuesto: valores de `participation_role`, `had_activity_type`, `decision_method` y `decision_outcome` de ELI-DL | [data.europarl.europa.eu/def/ep-roles](https://data.europarl.europa.eu/def/ep-roles) |
 | **SHACL** | W3C | Recommendation 2017 | Validación formal del grafo contra el modelo | [w3.org/TR/shacl](https://www.w3.org/TR/shacl/) |
 | **FRBR** | IFLA | Informe 1998 (act. 2009) | Modelo conceptual bibliográfico; base teórica de ELI | [repository.ifla.org](https://repository.ifla.org/handle/123456789/811) |
 | **Dublin Core Terms** | DCMI | actual | Metadata bibliográfica genérica | [dublincore.org/specifications](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) |
@@ -148,6 +190,22 @@ Bibliografía curada para quien quiera profundizar. No es exhaustiva — es el m
 4. **Heath, T. & Bizer, C. (2011).** *Linked Data: Evolving the Web into a Global Data Space.* Morgan & Claypool. Introducción canónica a los principios de linked data. Gratuita en línea. [linkeddatabook.com](http://linkeddatabook.com/editions/1.0/)
 
 5. **W3C (2013).** *Data on the Web Best Practices.* Recomendación sobre buenas prácticas para publicar datos en la web. Fundamento del modelo de publicación de Plaza. [w3.org/TR/dwbp](https://www.w3.org/TR/dwbp/)
+
+### Sobre datos parlamentarios y de concejos
+
+15. **Parlamento Europeo.** *ELI-EP Application Profile.* Perfil sobre ELI y ELI-DL para los documentos y actividades del Parlamento Europeo; modelo para el enfoque de Plaza. [europarl.github.io/eli-ep](https://europarl.github.io/eli-ep/)
+
+16. **OParl (versión 1.1).** Especificación de datos abiertos de concejos alemanes; la sesión incluye `participant`, las personas realmente presentes. [oparl.org/spezifikation/online-ansicht](https://oparl.org/spezifikation/online-ansicht/)
+
+17. **ORI-A.** Esquema XML neerlandés para información de concejos: entidades de reunión, participante, votación y persona ausente. [ori-a.nl/xml-schema](https://ori-a.nl/xml-schema)
+
+18. **Popolo Project.** Especificación de personas, organizaciones, membresías, mociones y votos. [popoloproject.com/specs](https://www.popoloproject.com/specs/)
+
+19. **W3C (2017).** *Web Annotation Data Model.* Recomendación; define `SpecificResource` y `FragmentSelector`. [w3.org/TR/annotation-model](https://www.w3.org/TR/annotation-model/)
+
+20. **Parlamento Europeo.** Vocabularios SKOS `ep-roles`, `ep-activities`, `ep-decision-methods` y `ep-statuses`. [data.europarl.europa.eu/def](https://data.europarl.europa.eu/def/ep-roles)
+
+21. **Senado de la República Italiana.** Ontología OSR de datos abiertos (de un solo país); se consultó para «presente que no vota» y minoría de relator. [dati.senato.it/osr](http://dati.senato.it/osr/)
 
 ### Sobre Akoma Ntoso
 
